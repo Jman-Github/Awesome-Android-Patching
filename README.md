@@ -1183,7 +1183,6 @@ ReVanced, Morphe, and Reseam patch repositories and related integrations.
 - [![IndusAryan](https://img.shields.io/github/last-commit/IndusAryan/twitter-patches?label=IndusAryan&logo=github)](https://github.com/IndusAryan/twitter-patches) ![Archived](https://img.shields.io/badge/status-archived-red)
 - [![breal-morphe-patches (uses Morphe)](https://img.shields.io/github/last-commit/brealorg/breal-morphe-patches?label=breal-morphe-patches%20%28uses%20Morphe%29&logo=github)](https://github.com/brealorg/breal-morphe-patches) ![Archived](https://img.shields.io/badge/status-archived-red)
 - [![photogrid-morphe (uses Morphe)](https://img.shields.io/github/last-commit/ameenalasady/photogrid-morphe?label=photogrid-morphe%20%28uses%20Morphe%29&logo=github)](https://github.com/ameenalasady/photogrid-morphe) ![Archived](https://img.shields.io/badge/status-archived-red)
-- [![revanced-patches-archive (uses ReVanced)](https://img.shields.io/github/last-commit/AmpleReVanced/revanced-patches-archive?label=revanced-patches-archive%20%28uses%20ReVanced%29&logo=github)](https://github.com/AmpleReVanced/revanced-patches-archive) ![Archived](https://img.shields.io/badge/status-archived-red)
 
 ## 🔨 Projects
 
